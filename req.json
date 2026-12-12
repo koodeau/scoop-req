@@ -1,0 +1,22 @@
+{
+    "version": "0.1.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/koodeau/req/releases/download/v0.1.1/req_0.1.1_windows_amd64.zip",
+            "bin": [
+                "req.exe"
+            ],
+            "hash": "0513c2b914366726593e4e3788f9cbad74b14b36d0cfde923ba46ec25a8a3d23"
+        },
+        "arm64": {
+            "url": "https://github.com/koodeau/req/releases/download/v0.1.1/req_0.1.1_windows_arm64.zip",
+            "bin": [
+                "req.exe"
+            ],
+            "hash": "fcee2620e99b66de3f4d7039907e845c057e836978bc648dd40c018a66b5085e"
+        }
+    },
+    "homepage": "https://github.com/koodeau/req",
+    "license": "MIT",
+    "description": "A tiny HTTP client for the terminal"
+}
